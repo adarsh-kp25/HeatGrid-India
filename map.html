@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeatGrid India | Interactive Map</title>
+
+    <link rel="stylesheet" href="map.css">
+
+    <!-- Leaflet Map Library -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <h1>🌞 HeatGrid <span>India</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="map.html">Heat Map</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="report.html">Report</a>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+
+    </header>
+
+    <main class="map-container">
+
+        <section class="map-heading">
+
+            <p class="eyebrow">EXPLORE COMMUNITY RESOURCES</p>
+
+            <h2>India Heat Safety Map</h2>
+
+            <p>
+                Explore illustrative locations of cooling centres
+                and drinking water points.
+            </p>
+
+        </section>
+
+        <section class="map-notice">
+            Demo map: all displayed locations are illustrative,
+            not verified operational facilities.
+        </section>
+
+        <section class="map-legend">
+
+            <span>🏥 Cooling Centre</span>
+
+            <span>💧 Water Point</span>
+
+        </section>
+
+        <div id="indiaMap"></div>
+
+        <p class="map-footer">
+            HeatGrid India | Community Heat Safety Network
+        </p>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="map.js"></script>
+
+</body>
+</html>

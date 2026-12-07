@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeatGrid India | Community Report</title>
+
+    <link rel="stylesheet" href="report.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <h1>🌞 HeatGrid <span>India</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="map.html">Heat Map</a>
+<a href="report.html">Report</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="report-container">
+
+        <section class="report-heading">
+            <p class="eyebrow">COMMUNITY PARTICIPATION</p>
+
+            <h2>Report a Heat Relief Facility</h2>
+
+            <p>
+                Help us identify drinking water points and
+                cooling facilities in your community.
+            </p>
+        </section>
+
+        <div class="report-notice">
+            Prototype form: submissions are not yet stored
+            or sent to any authority.
+        </div>
+
+        <form id="communityReportForm">
+
+            <h3>Facility Information</h3>
+
+            <label for="reporterName">Your Name</label>
+            <input
+                type="text"
+                id="reporterName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="reporterEmail">Email Address</label>
+            <input
+                type="email"
+                id="reporterEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="facilityType">Facility Type</label>
+            <select id="facilityType" required>
+                <option value="">Select facility type</option>
+                <option value="Cooling Centre">Cooling Centre</option>
+                <option value="Water Point">Drinking Water Point</option>
+            </select>
+
+            <label for="facilityName">Facility Name</label>
+            <input
+                type="text"
+                id="facilityName"
+                placeholder="Enter facility name"
+                required
+            >
+
+            <label for="city">City</label>
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city"
+                required
+            >
+
+            <label for="state">State</label>
+            <input
+                type="text"
+                id="state"
+                placeholder="Enter state"
+                required
+            >
+
+            <label for="facilityAddress">Full Address</label>
+            <textarea
+                id="facilityAddress"
+                placeholder="Enter complete facility address"
+                required
+            ></textarea>
+
+            <label for="facilityDetails">Additional Information</label>
+            <textarea
+                id="facilityDetails"
+                placeholder="Describe the facility and available facilities"
+            ></textarea>
+
+            <button type="submit">Submit Community Report</button>
+
+            <p id="reportMessage" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HeatGrid India | Prototype under development</p>
+    </footer>
+
+    <script src="report.js"></script>
+
+</body>
+</html>

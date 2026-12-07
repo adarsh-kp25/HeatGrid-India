@@ -1,0 +1,194 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7f5;
+    color: #243b35;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.topbar {
+    background: #123b35;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.topbar h1 {
+    font-size: 25px;
+}
+
+.topbar h1 span {
+    color: #ffc857;
+}
+
+.topbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.topbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.topbar nav a:hover {
+    color: #ffc857;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 5%;
+}
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #16816a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.heading h2 {
+    color: #123b35;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.heading p {
+    color: #65746e;
+}
+
+/* NOTICE */
+
+.notice {
+    background: #fff3dc;
+    color: #86571a;
+    padding: 15px 20px;
+    border-left: 5px solid #e6a23c;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+/* FILTERS */
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filters input,
+.filters select {
+    padding: 15px;
+    border: 1px solid #d5e2da;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+/* FACILITY CARDS */
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.facility-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1eae5;
+    box-shadow: 0 5px 18px rgba(20, 60, 45, 0.05);
+    transition: 0.3s;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+}
+
+.facility-card span {
+    color: #16816a;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.facility-card h3 {
+    margin: 15px 0 8px;
+    color: #123b35;
+}
+
+.facility-card p {
+    margin-bottom: 12px;
+}
+
+.facility-card small {
+    color: #8a9690;
+}
+
+#emptyMessage {
+    text-align: center;
+    padding: 35px;
+    color: #65746e;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123b35;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topbar {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .facility-grid,
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h2 {
+        font-size: 27px;
+    }
+
+    .container {
+        padding: 30px 5%;
+    }
+}

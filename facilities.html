@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facilities Directory | HeatGrid India</title>
+
+    <link rel="stylesheet" href="facilities.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>HeatGrid India</h1>
+            <p>Find cooling centres and drinking water points</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="map.html">Heat Map</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="report.html">Report</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h2>Facilities Directory</h2>
+            <p>
+                Explore sample cooling centres and drinking water
+                points across Indian cities.
+            </p>
+        </section>
+
+        <section class="filter-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by facility name or city..."
+            >
+
+            <select id="typeFilter">
+                <option value="all">All Facilities</option>
+                <option value="cooling">Cooling Centres</option>
+                <option value="water">Water Points</option>
+            </select>
+
+        </section>
+
+        <section id="facilityList" class="facility-grid">
+
+            <article class="facility-card" data-type="cooling">
+                <h3>Delhi Demo Centre</h3>
+                <p><strong>Type:</strong> Cooling Centre</p>
+                <p><strong>City:</strong> New Delhi</p>
+                <p class="sample-label">Illustrative sample listing</p>
+            </article>
+
+            <article class="facility-card" data-type="water">
+                <h3>Ahmedabad Demo Point</h3>
+                <p><strong>Type:</strong> Drinking Water Point</p>
+                <p><strong>City:</strong> Ahmedabad, Gujarat</p>
+                <p class="sample-label">Illustrative sample listing</p>
+            </article>
+
+            <article class="facility-card" data-type="cooling">
+                <h3>Mumbai Demo Centre</h3>
+                <p><strong>Type:</strong> Cooling Centre</p>
+                <p><strong>City:</strong> Mumbai, Maharashtra</p>
+                <p class="sample-label">Illustrative sample listing</p>
+            </article>
+
+            <article class="facility-card" data-type="water">
+                <h3>Jaipur Demo Point</h3>
+                <p><strong>Type:</strong> Drinking Water Point</p>
+                <p><strong>City:</strong> Jaipur, Rajasthan</p>
+                <p class="sample-label">Illustrative sample listing</p>
+            </article>
+
+            <article class="facility-card" data-type="cooling">
+                <h3>Bengaluru Demo Centre</h3>
+                <p><strong>Type:</strong> Cooling Centre</p>
+                <p><strong>City:</strong> Bengaluru, Karnataka</p>
+                <p class="sample-label">Illustrative sample listing</p>
+            </article>
+
+        </section>
+
+        <p id="emptyMessage" hidden>
+            No matching facilities found.
+        </p>
+
+        <p class="disclaimer">
+            Note: These are illustrative sample listings, not verified
+            operational facilities. Real facility data is not connected yet.
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 HeatGrid India | Building a safer India in extreme heat.</p>
+    </footer>
+
+    <script src="facilities.js"></script>
+
+</body>
+</html>
