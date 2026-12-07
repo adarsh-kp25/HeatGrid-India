@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeatGrid India | Heat Safety Network</title>
+
+    <meta name="description"
+        content="HeatGrid India is a community-driven heat safety network concept connecting people with heat-relief resources.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1 class="logo">🌞 HeatGrid <span>India</span></h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#mission">Our Mission</a>
+            <a href="#about">About</a>
+            <a href="#project-status">Our Progress</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#safety">Safety</a>
+            <a href="#report">Report</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home">
+            <h2>Building a Heat-Safer India</h2>
+
+            <p>
+                Connecting communities with cooling centres,
+                drinking water points and heat safety information.
+            </p>
+
+            <a href="#facilities">Explore Facilities</a>
+            <a href="#report">Report a Facility</a>
+        </section>
+
+        <!-- MISSION SECTION -->
+        <section id="mission">
+            <h2>Why HeatGrid India?</h2>
+
+            <p>
+                Extreme heat affects people across India.
+                Finding drinking water, shaded spaces and cooling
+                facilities should be easier for everyone.
+            </p>
+
+            <div class="mission-cards">
+
+                <article>
+                    <h3>🌡️ Heat Awareness</h3>
+                    <p>Understand heat risks and stay informed.</p>
+                </article>
+
+                <article>
+                    <h3>💧 Water Access</h3>
+                    <p>Help people discover drinking water points.</p>
+                </article>
+
+                <article>
+                    <h3>🏥 Cooling Support</h3>
+                    <p>Connect communities with heat-relief facilities.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About HeatGrid India</h2>
+
+            <p>
+                HeatGrid India aims to help people find heat-relief
+                resources and share useful community information
+                during extreme heat.
+            </p>
+        </section>
+
+        <!-- PROJECT STATUS -->
+        <section id="project-status">
+            <h2>Our Current Progress</h2>
+
+            <p>
+                HeatGrid India is currently an early-stage prototype.
+                We are building the platform step by step.
+            </p>
+
+            <div class="status-card">
+                <h3>🚧 Prototype in Development</h3>
+
+                <p>
+                    Website structure and initial design are ready.
+                    Facility data, community reporting and verification
+                    features are still under development.
+                </p>
+            </div>
+        </section>
+
+        <!-- FACILITIES SECTION -->
+        <section id="facilities">
+            <h2>Heat Relief Facilities</h2>
+
+            <p>
+                The following are examples for our prototype.
+                They are not verified live facilities.
+            </p>
+
+            <div class="facility-cards">
+
+                <article>
+                    <h3>🏥 Cooling Centres</h3>
+                    <p>Explore places that may provide relief from heat.</p>
+                </article>
+
+                <article>
+                    <h3>💧 Water Points</h3>
+                    <p>Discover locations for drinking water.</p>
+                </article>
+
+                <article>
+                    <h3>🌡️ Heat Safety Alerts</h3>
+                    <p>Learn about heat risks and safety precautions.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SAFETY SECTION -->
+        <section id="safety">
+            <h2>Stay Safe During Extreme Heat</h2>
+
+            <p>
+                Simple precautions can help reduce the risk
+                of heat-related illness.
+            </p>
+
+            <div class="safety-cards">
+
+                <article>
+                    <h3>💧 Stay Hydrated</h3>
+                    <p>Drink water regularly throughout the day.</p>
+                </article>
+
+                <article>
+                    <h3>🌳 Find Shade</h3>
+                    <p>Take breaks in shaded or cooler places.</p>
+                </article>
+
+                <article>
+                    <h3>👕 Wear Light Clothes</h3>
+                    <p>Choose lightweight and comfortable clothing.</p>
+                </article>
+
+                <article>
+                    <h3>☀️ Avoid Peak Heat</h3>
+                    <p>Limit outdoor activity during the hottest hours.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- REPORT SECTION -->
+        <section id="report">
+            <h2>Report a Facility</h2>
+
+            <p>
+                Help us collect community information
+                about water points and cooling centres.
+            </p>
+
+            <form id="reportForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="facility">Facility Type</label>
+                <select id="facility" name="facility" required>
+                    <option value="">Select facility</option>
+                    <option value="cooling-centre">Cooling Centre</option>
+                    <option value="water-point">Water Point</option>
+                </select>
+
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location"
+                    placeholder="Enter facility location" required>
+
+                <label for="details">Additional Details</label>
+                <textarea id="details" name="details"
+                    placeholder="Enter additional information"></textarea>
+
+                <button type="submit">Submit Report</button>
+
+            </form>
+
+            <p class="form-note">
+                Note: This prototype form does not save or send reports yet.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" title="Go to top">↑</button>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 HeatGrid India. Built for a safer India.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
