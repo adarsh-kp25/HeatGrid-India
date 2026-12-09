@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Heat Analytics | HeatGrid India</title>
+
+    <link rel="stylesheet" href="analytics.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>HeatGrid India</h1>
+        <p>Heat Intelligence and Community Safety</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analytics.html">Analytics</a>
+        <a href="map.html">Heat Map</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="report.html">Report</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h2>Heat Analytics Dashboard</h2>
+            <p>
+                Explore sample heat-risk trends and facility coverage
+                across selected Indian cities.
+            </p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Average Temperature</h3>
+                <p class="stat-value">-- °C</p>
+                <span>Live data not connected</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Cities Monitored</h3>
+                <p class="stat-value">5</p>
+                <span>Illustrative sample cities</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Cooling Centres</h3>
+                <p class="stat-value">3</p>
+                <span>Sample listings</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Water Points</h3>
+                <p class="stat-value">2</p>
+                <span>Sample listings</span>
+            </div>
+
+        </section>
+
+        <section class="analytics-section">
+
+            <div class="section-heading">
+                <h2>City-wise Heat Risk</h2>
+                <p>Illustrative risk categories, not live assessments.</p>
+
+<label for="citySelector">Select a city:</label>
+
+<select id="citySelector">
+    <option value="Delhi">Delhi</option>
+    <option value="Ahmedabad">Ahmedabad</option>
+    <option value="Mumbai">Mumbai</option>
+    <option value="Jaipur">Jaipur</option>
+    <option value="Bengaluru">Bengaluru</option>
+</select>
+
+<div id="cityRiskDetails">
+    <h3>Delhi Heat Risk Overview</h3>
+    <p>Sample risk category: High</p>
+    <p>Data source: Demonstration data</p>
+</div>
+
+            </div>
+
+            <div class="risk-list">
+
+                <div class="risk-item">
+                    <span>Delhi</span>
+                    <span class="risk-level high">High</span>
+                </div>
+
+                <div class="risk-item">
+                    <span>Ahmedabad</span>
+                    <span class="risk-level high">High</span>
+                </div>
+
+                <div class="risk-item">
+                    <span>Mumbai</span>
+                    <span class="risk-level moderate">Moderate</span>
+                </div>
+
+                <div class="risk-item">
+                    <span>Jaipur</span>
+                    <span class="risk-level high">High</span>
+                </div>
+
+                <div class="risk-item">
+                    <span>Bengaluru</span>
+                    <span class="risk-level low">Low</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="analytics-section">
+
+            <h2>Temperature Trend</h2>
+
+            <p>
+                Sample temperature readings for demonstration.
+                These are not current weather observations.
+            </p>
+
+            <div class="chart-container">
+                <canvas id="temperatureChart"></canvas>
+            </div>
+
+        </section>
+
+        <section class="analytics-section">
+
+            <h2>Facility Coverage</h2>
+
+            <p>
+                Current illustrative facility distribution in this prototype.
+            </p>
+
+            <div class="coverage-bar">
+                <div class="coverage-label">
+                    <span>Cooling Centres</span>
+                    <strong>3</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill cooling-fill"></div>
+                </div>
+            </div>
+
+            <div class="coverage-bar">
+                <div class="coverage-label">
+                    <span>Drinking Water Points</span>
+                    <strong>2</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill water-fill"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <p class="disclaimer">
+            Disclaimer: All analytics and risk categories on this page
+            are illustrative demo data. No live weather feed or verified
+            facility database is connected.
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 HeatGrid India | Heat Safety for Everyone</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="analytics.js"></script>
+
+</body>
+</html>

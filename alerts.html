@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heat Alerts | HeatGrid India</title>
+    <link rel="stylesheet" href="alerts.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🚨 Heat Alert Center</h1>
+    <p>Stay informed. Stay safe.</p>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="map.html">Heat Map</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="report.html">Report</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>City Heat Warnings</h2>
+        <p>Check sample heat-risk alerts and follow the recommended precautions.</p>
+        <p class="notice">Demo alerts only — not official or live weather warnings.</p>
+    </section>
+
+    <section class="alert-summary">
+        <div class="summary-card high">
+            <h3>High Risk</h3>
+            <p>3 Cities</p>
+        </div>
+        <div class="summary-card moderate">
+            <h3>Moderate Risk</h3>
+            <p>1 City</p>
+        </div>
+        <div class="summary-card low">
+            <h3>Low Risk</h3>
+            <p>1 City</p>
+        </div>
+    </section>
+
+    <section class="filter-section">
+        <label for="riskFilter">Filter alerts:</label>
+        <select id="riskFilter">
+            <option value="all">All Alerts</option>
+            <option value="high">High Risk</option>
+            <option value="moderate">Moderate Risk</option>
+            <option value="low">Low Risk</option>
+        </select>
+    </section>
+
+    <section id="alertList" class="alert-list">
+
+        <article class="alert-card" data-risk="high">
+            <span class="risk-tag high-tag">HIGH RISK</span>
+            <h3>Delhi</h3>
+            <p>Sample Temperature: 39°C</p>
+            <p>Precaution: Avoid direct sunlight during peak afternoon hours.</p>
+        </article>
+
+        <article class="alert-card" data-risk="high">
+            <span class="risk-tag high-tag">HIGH RISK</span>
+            <h3>Ahmedabad</h3>
+            <p>Sample Temperature: 40°C</p>
+            <p>Precaution: Drink water regularly and use shaded areas.</p>
+        </article>
+
+        <article class="alert-card" data-risk="moderate">
+            <span class="risk-tag moderate-tag">MODERATE RISK</span>
+            <h3>Mumbai</h3>
+            <p>Sample Temperature: 33°C</p>
+            <p>Precaution: Stay hydrated and take breaks outdoors.</p>
+        </article>
+
+        <article class="alert-card" data-risk="high">
+            <span class="risk-tag high-tag">HIGH RISK</span>
+            <h3>Jaipur</h3>
+            <p>Sample Temperature: 38°C</p>
+            <p>Precaution: Limit strenuous outdoor activities during hot periods.</p>
+        </article>
+
+        <article class="alert-card" data-risk="low">
+            <span class="risk-tag low-tag">LOW RISK</span>
+            <h3>Bengaluru</h3>
+            <p>Sample Temperature: 29°C</p>
+            <p>Precaution: Continue normal precautions and stay hydrated.</p>
+        </article>
+
+    </section>
+
+    <p id="emptyMessage" hidden>No alerts found for this category.</p>
+
+</main>
+
+<script src="alerts.js"></script>
+</body>
+</html>
